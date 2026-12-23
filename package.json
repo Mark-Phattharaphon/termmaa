@@ -1,0 +1,18 @@
+{
+  "name": "termmaa-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TermMaa game top-up — Express + MySQL backend (CSS326 Sec 8 Group 07)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "genkey": "node -e \"console.log(require('crypto').randomBytes(32).toString('hex'))\""
+  },
+  "dependencies": {
+    "bcryptjs": "2.4.3",
+    "dotenv": "16.4.7",
+    "express": "4.22.3",
+    "express-session": "1.19.0",
+    "mysql2": "3.24.5"
+  }
+}
